@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wikar Edits – Video Editor &amp; Colorist</title>
+<meta name="description" content="Wikar Edits is a video editing and color grading studio crafting high-retention Reels, YouTube long-form, and brand films.">
+<meta property="og:title" content="Wikar Edits – Beyond the Frame">
+<meta property="og:description" content="Video editing, color grading and sound design built for retention and feeling.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/portrait.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23050609'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23245BFF' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23C7FF00'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=9">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<div id="bar"></div><div id="cur"></div><div id="cur2"></div>
+<button type="button" id="guide-orb" aria-label="Scroll guide — jump to next section"><span class="go-core"></span><span class="go-ring"></span><span class="go-tip" id="go-tip"></span></button>
+<header id="site-header">
+ <a class="brand" href="#hero">Wikar<br>Edits</a>
+ <nav>
+  <button type="button" class="pill ghost sound-btn" id="sound-btn" aria-pressed="false" aria-label="Toggle ambient music"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="sound-txt">Sound</span></button>
+  <a class="pill ghost" href="#work">Work</a>
+  <a class="pill" href="#contact">Say hello</a>
+ </nav>
+</header>
+
+<section id="hero" aria-label="Introduction">
+ <div class="stick" id="stage">
+  <div class="beams"></div>
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="hero-bg-word" aria-hidden="true">PORTFOLIO</div>
+  <svg id="ringB" class="ring" viewBox="0 0 1200 640" aria-hidden="true"><defs>
+   <linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#245BFF"/><stop offset=".55" stop-color="#C7FF00"/><stop offset="1" stop-color="#245BFF"/></linearGradient>
+   <filter id="gl" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+   <clipPath id="lh"><rect x="-700" y="0" width="1400" height="700"/></clipPath></defs>
+   <g transform="translate(600 320) rotate(-14)"><ellipse rx="500" ry="135" fill="none" stroke="url(#rg)" stroke-width="9" opacity=".55" filter="url(#gl)"/><ellipse rx="500" ry="135" fill="none" stroke="url(#rg)" stroke-width="2.5"/><ellipse rx="560" ry="190" fill="none" stroke="url(#rg)" stroke-width="1.5" opacity=".45" transform="rotate(7)"/></g></svg>
+  <div id="hero-cards"></div>
+  <div id="sbg"><img id="photo" alt="Portrait of Wikar" src="assets/portrait.jpg"><div id="core"></div></div>
+  <div id="sglass"></div>
+  <svg id="ringF" class="ring" viewBox="0 0 1200 640" aria-hidden="true"><g transform="translate(600 320) rotate(-14)"><g clip-path="url(#lh)"><ellipse rx="500" ry="135" fill="none" stroke="url(#rg)" stroke-width="9" opacity=".55" filter="url(#gl)"/><ellipse rx="500" ry="135" fill="none" stroke="url(#rg)" stroke-width="2.5"/></g></g></svg>
+  <div id="hl">
+   <h1><span>Beyond</span><span class="b">the frame.</span></h1>
+   <p>Video editing, color grading and sound built for retention and feeling.</p>
+   <div class="hl-actions">
+    <a class="pill" href="#work">See the work</a>
+    <button type="button" class="pill ghost" id="reel-btn">Watch showreel</button>
+   </div>
+  </div>
+  <div id="cue"><span>Scroll down</span><svg class="cue-arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.5 5L7 9.5L11.5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="orbit-hint" id="orbit-hint" aria-hidden="true">
+   <span>Watch video</span>
+   <svg width="46" height="28" viewBox="0 0 46 28" fill="none"><path d="M4 6C18 4 30 10 38 22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M31 20L38.5 22.5L39.5 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="hero-editorial" id="hero-editorial">
+   <div class="he-left">
+    <p class="he-hello">Hello, I’m</p>
+    <h2 class="he-name">WIKAR<br>WANI</h2>
+    <p class="he-role">VIDEO EDITOR &amp; COLORIST</p>
+    <p class="he-bio">I'm a video editor focused on cinematic storytelling, engaging short-form content, brand films and long-form videos. I combine editing, colour grading and sound design to create visuals that leave an impression.</p>
+    <span class="he-avail"><i aria-hidden="true"></i>AVAILABLE FOR PROJECTS</span>
+   </div>
+   <div class="he-right">
+    <div class="he-item"><strong>SHORT-FORM</strong><span>Reels and social content.</span></div>
+    <div class="he-item"><strong>LONG-FORM</strong><span>YouTube and visual storytelling.</span></div>
+    <div class="he-item"><strong>BRAND FILMS</strong><span>Commercial and cinematic editing.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="tk"><span>Brand films</span><span>Reels &amp; Shorts</span><span>YouTube long-form</span><span>Color grading</span><span>Sound design</span><span>Motion graphics</span><span>Brand films</span><span>Reels &amp; Shorts</span><span>YouTube long-form</span><span>Color grading</span><span>Sound design</span><span>Motion graphics</span></div></div>
+
+<section class="state" aria-label="Approach">
+ <div class="row" id="r1">Cut. Rhythm. Emotion. Cut. Rhythm.</div>
+ <div class="row o" id="r2">Edits that hold every second. Edits that</div>
+ <p class="rv">Every timeline starts the same way: find the emotional pulse in the raw footage, then sculpt pace, sound and color around it.</p>
+</section>
+
+<section id="process" aria-label="Process"><div class="pin"><h2 class="sp">How raw footage becomes a film</h2><div class="track" id="track"><article class="pc"><span class="orb" style="--o1:#46d9ff;--o2:#0a3a6a"></span><h3>Find the pulse</h3><p>Every edit starts in the selects. I watch the raw footage for the micro-moments that carry the story.</p></article><article class="pc"><span class="orb" style="--o1:#ffd84a;--o2:#7a3a00"></span><h3>Sculpt the pace</h3><p>Hook, tension, release. Whether it’s a 20-second Reel or a 20-minute documentary, every cut earns its frame.</p></article><article class="pc"><span class="orb" style="--o1:#3dffc6;--o2:#05403a"></span><h3>Layer the sound</h3><p>Foley, risers, room tone and score. Sound does half the storytelling before the viewer even notices.</p></article><article class="pc"><span class="orb" style="--o1:#8fa8ff;--o2:#1b2a8a"></span><h3>Grade and deliver</h3><p>Balanced skin tones, filmic contrast and mastered exports tuned for YouTube, Instagram and cinema screens.</p></article></div><div class="pbar"><i id="pfill"></i></div></div></section>
+
+<section class="grade-lab" id="grade-lab" aria-label="Color grading comparison">
+ <div class="grade-head">
+  <div>
+   <span class="lb-badge">Color &amp; Finishing</span>
+   <h2 class="sp">From flat log to cinema.</h2>
+  </div>
+  <div class="look-pills" role="tablist" aria-label="Select color grade preset">
+   <button type="button" class="flt active" data-look="cobalt" role="tab" aria-selected="true">Cobalt Night</button>
+   <button type="button" class="flt" data-look="tungsten" role="tab" aria-selected="false">Warm Tungsten</button>
+   <button type="button" class="flt" data-look="clean" role="tab" aria-selected="false">Clean Rec.709</button>
+  </div>
+ </div>
+ <div class="grade-grid">
+  <div class="grade-card">
+   <div class="ba-wrap is-vertical" style="--pos:52%">
+    <div class="ba-layer ba-after" data-look="cobalt">
+     <video class="ba-vid-after" data-src="assets/detailing%20check.mov#t=0.5" preload="none" playsinline muted loop aria-label="Graded vertical reel 1"></video>
+     <span class="ba-tag ba-tag-r">GRADED</span>
+    </div>
+    <div class="ba-layer ba-before">
+     <video class="ba-vid-before" data-src="assets/detailing%20check.mov#t=0.5" preload="none" playsinline muted loop aria-label="Raw vertical reel 1"></video>
+     <span class="ba-tag ba-tag-l">RAW</span>
+    </div>
+    <input type="range" class="ba-range" min="5" max="95" value="52" aria-label="Compare raw vs graded reel 1">
+    <div class="ba-line" aria-hidden="true"><span class="ba-knob">&#8596;</span></div>
+   </div>
+   <div class="grade-controls">
+    <button type="button" class="pill ghost grade-play" aria-label="Play or pause reel 1">Play</button>
+   </div>
+  </div>
+  <div class="grade-card">
+   <div class="ba-wrap is-vertical" style="--pos:52%">
+    <div class="ba-layer ba-after" data-look="cobalt">
+     <video class="ba-vid-after" data-src="assets/cambridge%20scripted.mp4#t=0.5" preload="none" playsinline muted loop aria-label="Graded vertical reel 2"></video>
+     <span class="ba-tag ba-tag-r">GRADED</span>
+    </div>
+    <div class="ba-layer ba-before">
+     <video class="ba-vid-before" data-src="assets/cambridge%20scripted.mp4#t=0.5" preload="none" playsinline muted loop aria-label="Raw vertical reel 2"></video>
+     <span class="ba-tag ba-tag-l">RAW</span>
+    </div>
+    <input type="range" class="ba-range" min="5" max="95" value="52" aria-label="Compare raw vs graded reel 2">
+    <div class="ba-line" aria-hidden="true"><span class="ba-knob">&#8596;</span></div>
+   </div>
+   <div class="grade-controls">
+    <button type="button" class="pill ghost grade-play" aria-label="Play or pause reel 2">Play</button>
+   </div>
+  </div>
+  <div class="grade-card">
+   <div class="ba-wrap is-vertical" style="--pos:52%">
+    <div class="ba-layer ba-after" data-look="cobalt">
+     <video class="ba-vid-after" data-src="assets/beryl%2014%20oct%20video%202.mov#t=0.5" preload="none" playsinline muted loop aria-label="Graded vertical reel 3"></video>
+     <span class="ba-tag ba-tag-r">GRADED</span>
+    </div>
+    <div class="ba-layer ba-before">
+     <video class="ba-vid-before" data-src="assets/beryl%2014%20oct%20video%202.mov#t=0.5" preload="none" playsinline muted loop aria-label="Raw vertical reel 3"></video>
+     <span class="ba-tag ba-tag-l">RAW</span>
+    </div>
+    <input type="range" class="ba-range" min="5" max="95" value="52" aria-label="Compare raw vs graded reel 3">
+    <div class="ba-line" aria-hidden="true"><span class="ba-knob">&#8596;</span></div>
+   </div>
+   <div class="grade-controls">
+    <button type="button" class="pill ghost grade-play" aria-label="Play or pause reel 3">Play</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="work" id="work" aria-label="Selected work">
+ <div class="work-head">
+  <h2 class="sp">Selected work</h2>
+  <div class="filters" role="tablist" aria-label="Filter projects by format">
+   <button type="button" class="flt active" data-cat="all" role="tab" aria-selected="true">All</button>
+   <button type="button" class="flt" data-cat="reels" role="tab" aria-selected="false">Reels</button>
+   <button type="button" class="flt" data-cat="longform" role="tab" aria-selected="false">Long-Form</button>
+   <button type="button" class="flt" data-cat="brand" role="tab" aria-selected="false">Brand</button>
+  </div>
+ </div>
+ <div class="grid" id="work-grid"></div>
+</section>
+
+<section class="impact" id="impact" aria-label="Clients and impact">
+ <div class="impact-head">
+  <h2 class="sp">Built to hold attention.</h2>
+  <p class="rv">Trusted by creators, studios and product teams who care about retention as much as craft.</p>
+ </div>
+ <div class="metrics" id="metrics-grid"></div>
+ <div class="services" id="services-grid"></div>
+ <div class="quotes" id="quotes-grid"></div>
+</section>
+
+<section class="lime" aria-label="Invitation"><span class="ball" id="ball" aria-hidden="true"></span>
+ <h2 class="sp">Let’s make something worth watching.</h2>
+ <p class="rv">YouTube channels, brand launches, Reels and documentaries. Send me your raw footage and brief—I’ll turn it into a cut people finish.</p>
+</section>
+
+<div class="panelwrap" id="contact">
+ <div class="panel">
+  <div>
+   <h2 class="sp">Always beyond the frame.</h2>
+   <div class="links rv" id="contact-links">
+    <button type="button" class="pill" id="inquire-btn">Start a project</button>
+    <a class="pill ghost" id="email-link" href="mailto:wikarwani36@gmail.com">Email me</a>
+   </div>
+   <small>© 2027 Wikar Edits. All rights reserved.</small>
+  </div>
+  <img class="me" alt="Portrait of Wikar against a teal backdrop" src="assets/portrait.jpg" loading="lazy">
+ </div>
+</div>
+
+<!-- Video Lightbox Modal -->
+<div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+ <div class="modal-backdrop" data-close="lightbox"></div>
+ <div class="modal-dialog lb-dialog">
+  <button type="button" class="modal-close" data-close="lightbox" aria-label="Close video player">&times;</button>
+  <div class="lb-stage" id="lb-stage"></div>
+  <div class="lb-meta">
+   <div class="lb-head">
+    <span class="lb-badge" id="lb-cat">Brand</span>
+    <span class="lb-dur" id="lb-dur">00:30</span>
+   </div>
+   <h3 id="lb-title">Project Title</h3>
+   <p class="lb-outcome" id="lb-outcome"></p>
+   <dl class="lb-specs">
+    <div><dt>Client</dt><dd id="lb-client"></dd></div>
+    <div><dt>Role</dt><dd id="lb-role"></dd></div>
+    <div><dt>Tools</dt><dd id="lb-tools"></dd></div>
+   </dl>
+  </div>
+ </div>
+</div>
+
+<!-- Project Inquiry Modal -->
+<div class="modal" id="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby="inq-title" hidden>
+ <div class="modal-backdrop" data-close="inquiry-modal"></div>
+ <div class="modal-dialog inq-dialog">
+  <button type="button" class="modal-close" data-close="inquiry-modal" aria-label="Close inquiry form">&times;</button>
+  <span class="lb-badge">New Project</span>
+  <h3 id="inq-title">Tell me about your cut.</h3>
+  <p class="inq-sub">Share your footage link, format and target deadline. I reply within 24 hours.</p>
+  <form id="inquiry-form" class="inq-form">
+   <div class="inq-row">
+    <label>Your name<input type="text" name="name" required placeholder="Alex Rivera"></label>
+    <label>Email<input type="email" name="email" required placeholder="alex@studio.com"></label>
+   </div>
+   <div class="inq-row">
+    <label>Project format
+     <select name="format" required>
+      <option value="Reels / Short-Form">Reels / Short-Form</option>
+      <option value="YouTube Long-Form">YouTube Long-Form</option>
+      <option value="Brand / Commercial">Brand / Commercial</option>
+      <option value="Color Grading Only">Color Grading Only</option>
+      <option value="Monthly Retainer">Monthly Retainer</option>
+     </select>
+    </label>
+    <label>Target timeline
+     <select name="timeline">
+      <option value="ASAP (48-72h)">ASAP (48–72h)</option>
+      <option value="1-2 Weeks">1–2 Weeks</option>
+      <option value="This Month">This Month</option>
+      <option value="Ongoing Retainer">Ongoing Retainer</option>
+     </select>
+    </label>
+   </div>
+   <label>Project brief / raw footage link<textarea name="message" rows="4" required placeholder="Tell me about the pacing, references, deliverables, or paste a Frame.io / Drive link..."></textarea></label>
+   <div class="inq-actions">
+    <button type="submit" class="pill" id="inq-submit">Send inquiry</button>
+    <span class="inq-status" id="inq-status" role="status" aria-live="polite"></span>
+   </div>
+  </form>
+ </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js" defer></script>
+<script src="js/projects.js?v=7" defer></script>
+<script src="js/main.js?v=9" defer></script>
+</body>
+</html>
